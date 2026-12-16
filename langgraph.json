@@ -1,0 +1,9 @@
+{
+    "dependecies": [
+        "."
+    ],
+    "graphs": {
+        "agent": "./agent_basico.py"
+    },
+    "env": ".env"
+}
