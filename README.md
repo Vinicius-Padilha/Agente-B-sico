@@ -51,7 +51,7 @@ Para evitar alucinações, o agente foi configurado via `system_prompt` para **n
 
 4. **Inicie o assistente:**
    ```bash
-   uv run main.py
+   uv run agent_basico.py
    ```
    *(ou `python main.py`)*
 
@@ -97,6 +97,6 @@ To prevent hallucinations, the agent is configured via `system_prompt` to **neve
 
 4. **Run the assistant:**
    ```bash
-   uv run main.py
+   uv run agent_basico.py
    ```
    *(or `python main.py`)*
