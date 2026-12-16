@@ -4,11 +4,6 @@
 
 > Terminal-based virtual assistant built in Python using *LangChain**, *Groq*, and *Tavily Search*.
 
-![Python](https://shields.io)
-![LangChain](https://shields.io)
-![Groq](https://shields.io)
-![Tavily](https://shields.io)
-
 ---
 
 ## Português
